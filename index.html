@@ -3,110 +3,400 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog - História da Nike</title>
-    <link rel="stylesheet" href="style.css">
+    <title>★ NIKE Y2K ZONE - KICKS & GRAFFITI ★</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Permanent+Marker&family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        /* === ESTILOS GERAIS (Y2K / ESTÉTICA ANOS 2000) === */
+        * {
+            box-sizing: border-box;
+            cursor: url('https://cur.cursors-4u.net/symbols/sym-1/sym49.cur'), auto; /* Cursor retrô fallback */
+        }
+
+        body {
+            background-color: #050b14;
+            background-image: 
+                radial-gradient(circle at 50% 50%, #1a365d 0%, #000 100%),
+                linear-gradient(0deg, rgba(0, 162, 255, 0.1) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 4px; /* Efeito linhas de TV CRT */
+            color: #e0f2fe;
+            font-family: 'VT323', monospace;
+            font-size: 20px;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Container Principal com Estilo Prateado Metálico */
+        .wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #8a9ba8 0%, #dbeafe 50%, #475569 100%);
+            padding: 5px;
+            border: 4px outset #94a3b8;
+            box-shadow: 0 0 20px rgba(0, 162, 255, 0.6), inset 0 0 15px rgba(255, 255, 255, 0.8);
+        }
+
+        .main-content {
+            background-color: #0b1329;
+            border: 2px inset #64748b;
+            padding: 20px;
+        }
+
+        /* Marquise / Banners Deslizantes Clássicos */
+        marquee {
+            background: linear-gradient(90deg, #1e40af, #0284c7, #1e40af);
+            color: #ffffff;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 12px;
+            padding: 8px;
+            border: 2px solid #93c5fd;
+            text-shadow: 2px 2px #000;
+            margin-bottom: 20px;
+        }
+
+        /* Cabeçalho & Logo Grafite */
+        header {
+            text-align: center;
+            border-bottom: 3px dashed #38bdf8;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .graffiti-title {
+            font-family: 'Permanent Marker', cursive;
+            font-size: 58px;
+            color: #38bdf8;
+            text-shadow: 
+                3px 3px 0px #000,
+                -2px -2px 0px #fff,
+                0px 0px 15px #0284c7;
+            transform: rotate(-3deg);
+            margin: 10px 0;
+            display: inline-block;
+        }
+
+        .tagline {
+            color: #cbd5e1;
+            letter-spacing: 2px;
+        }
+
+        /* Layout de Colunas (Estilo Tabela / 2000s) */
+        .layout-grid {
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 650px) {
+            .layout-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Menu Lateral Metálico */
+        aside {
+            background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+            border: 3px double #38bdf8;
+            padding: 10px;
+        }
+
+        aside h3 {
+            font-family: 'Press Start 2P', cursive;
+            font-size: 10px;
+            color: #93c5fd;
+            border-bottom: 2px solid #38bdf8;
+            padding-bottom: 5px;
+            text-align: center;
+        }
+
+        .nav-btn {
+            display: block;
+            width: 100%;
+            background: linear-gradient(180deg, #cbd5e1 0%, #64748b 100%);
+            color: #0f172a;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 9px;
+            text-align: center;
+            padding: 10px 5px;
+            margin: 8px 0;
+            text-decoration: none;
+            border: 2px outset #f1f5f9;
+            font-weight: bold;
+        }
+
+        .nav-btn:hover {
+            background: #38bdf8;
+            color: #fff;
+            border-style: inset;
+            box-shadow: 0 0 10px #38bdf8;
+        }
+
+        /* Galeria de Tênis Interativa */
+        .sneaker-section {
+            background: rgba(15, 23, 42, 0.8);
+            border: 2px solid #1e40af;
+            padding: 15px;
+        }
+
+        .sneaker-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .sneaker-card {
+            background: linear-gradient(145deg, #1e293b, #0f172a);
+            border: 2px solid #475569;
+            padding: 10px;
+            text-align: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .sneaker-card:hover {
+            transform: scale(1.05);
+            border-color: #38bdf8;
+            box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
+        }
+
+        .sneaker-card img {
+            width: 100%;
+            height: 120px;
+            object-fit: contain;
+            background: radial-gradient(circle, #334155 0%, transparent 70%);
+            border-bottom: 1px solid #334155;
+            margin-bottom: 8px;
+        }
+
+        .sneaker-card h4 {
+            margin: 5px 0;
+            color: #e2e8f0;
+            font-size: 18px;
+        }
+
+        /* Botão Interativo */
+        .like-btn {
+            background: linear-gradient(180deg, #38bdf8 0%, #1d4ed8 100%);
+            border: 2px outset #93c5fd;
+            color: white;
+            padding: 5px 10px;
+            font-family: 'VT323', monospace;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        .like-btn:active {
+            border-style: inset;
+        }
+
+        /* Area de Grafite Interativo / Recados */
+        .graffiti-wall {
+            margin-top: 25px;
+            background: #000;
+            border: 2px dashed #38bdf8;
+            padding: 15px;
+        }
+
+        .graffiti-wall h3 {
+            font-family: 'Permanent Marker', cursive;
+            color: #38bdf8;
+            font-size: 24px;
+            margin-top: 0;
+        }
+
+        .wall-display {
+            background: #090d16;
+            border: 1px solid #1e3a8a;
+            min-height: 80px;
+            padding: 10px;
+            margin-bottom: 10px;
+            color: #00ffcc;
+            font-family: 'VT323', monospace;
+            font-size: 22px;
+            word-break: break-all;
+        }
+
+        .graffiti-input {
+            width: calc(100% - 90px);
+            padding: 8px;
+            background: #0f172a;
+            border: 1px solid #38bdf8;
+            color: #fff;
+            font-family: 'VT323', monospace;
+            font-size: 18px;
+        }
+
+        .spray-btn {
+            width: 80px;
+            padding: 8px;
+            background: #2563eb;
+            border: 2px outset #60a5fa;
+            color: white;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 9px;
+            cursor: pointer;
+        }
+
+        /* Rodapé com GIF/Contador */
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            border-top: 2px solid #334155;
+            padding-top: 15px;
+            font-size: 16px;
+            color: #94a3b8;
+        }
+
+        .counter {
+            display: inline-block;
+            background: #000;
+            color: #00ff00;
+            padding: 2px 8px;
+            border: 1px solid #333;
+            font-family: monospace;
+            margin-top: 5px;
+        }
+    </style>
 </head>
 <body>
 
-<header>
-    <h1>👟 História da Nike</h1>
-    <p>Conheça a trajetória da maior marca esportiva do mundo.</p>
-</header>
+    <div class="wrapper">
+        <div class="main-content">
+            
+            <marquee scrollamount="5">
+                ⚡ BEM-VINDO AO NIKE Y2K VAULT ⚡ OS MELHORES SNEAKERS DOS ANOS 2000 ⚡ AIR MAX 97 SILVER BULLET ⚡ SHOX R4 ⚡ AIR FORCE 1 ⚡ STREETWEAR CULTURE ⚡
+            </marquee>
 
-<nav>
-    <a href="#historia">História</a>
-    <a href="#tenis">Tênis Famosos</a>
-    <a href="#curiosidades">Curiosidades</a>
-</nav>
+            <header>
+                <div class="graffiti-title">NIKE // STREET 2000</div>
+                <div class="tagline">[ PRATA & AZUL - THE METALLIC ERA ]</div>
+            </header>
 
-<main>
+            <div class="layout-grid">
+                
+                <aside>
+                    <h3>NAVEGAÇÃO</h3>
+                    <a href="#gallery" class="nav-btn">KICKS</a>
+                    <a href="#wall" class="nav-btn">GRAFITE WALL</a>
+                    <a href="javascript:void(0)" class="nav-btn" onclick="playSwooshSound()">AUDIO ♫</a>
+                    
+                    <div style="text-align: center; margin-top: 20px;">
+                        <span style="font-size: 12px; color: #38bdf8;">ESTILO Y2K</span>
+                        <p style="font-size: 14px; color: #94a3b8;">Design futurista, bordas metálicas e a era de ouro dos tênis mola.</p>
+                    </div>
+                </aside>
 
-<section id="historia" class="card">
-    <h2>A História da Nike</h2>
+                <main class="sneaker-section" id="gallery">
+                    <h2 style="font-family: 'Permanent Marker', cursive; color: #93c5fd; margin-top:0;">
+                        ★ ICONIC KICKS (2000s)
+                    </h2>
+                    
+                    <div class="sneaker-grid">
+                        
+                        <div class="sneaker-card">
+                            <img src="https://images.officialkeebs.com/nike_shox_r4.png" alt="Nike Shox R4" onerror="this.src='https://via.placeholder.com/150/0b1329/38bdf8?text=Shox+R4+Silver'">
+                            <h4>Nike Shox R4</h4>
+                            <p style="font-size:14px; color:#94a3b8;">O clássico de molas prateado e azul.</p>
+                            <button class="like-btn" onclick="addHype(this)">🔥 Hype (+<span class="count">104</span>)</button>
+                        </div>
 
-    <p>
-        A Nike foi fundada em 1964 por <strong>Phil Knight</strong> e
-        <strong>Bill Bowerman</strong> com o nome de
-        <strong>Blue Ribbon Sports</strong>. Inicialmente, a empresa
-        importava tênis japoneses para competir com marcas alemãs.
-    </p>
+                        <div class="sneaker-card">
+                            <img src="https://images.officialkeebs.com/nike_air_max_97.png" alt="Nike Air Max 97" onerror="this.src='https://via.placeholder.com/150/0b1329/38bdf8?text=Air+Max+97'">
+                            <h4>Air Max 97</h4>
+                            <p style="font-size:14px; color:#94a3b8;">Estética futurista metálica "Silver Bullet".</p>
+                            <button class="like-btn" onclick="addHype(this)">🔥 Hype (+<span class="count">88</span>)</button>
+                        </div>
 
-    <p>
-        Em 1971, a empresa passou a se chamar
-        <strong>Nike</strong>, inspirada na deusa grega da vitória.
-        No mesmo ano surgiu o famoso logotipo
-        <strong>Swoosh</strong>, criado pela estudante Carolyn Davidson.
-    </p>
+                        <div class="sneaker-card">
+                            <img src="https://images.officialkeebs.com/nike_air_force_1.png" alt="Nike Air Force 1" onerror="this.src='https://via.placeholder.com/150/0b1329/38bdf8?text=Air+Force+1'">
+                            <h4>Air Force 1 Low</h4>
+                            <p style="font-size:14px; color:#94a3b8;">Lenda do Hip-Hop e da cultura urbana.</p>
+                            <button class="like-btn" onclick="addHype(this)">🔥 Hype (+<span class="count">210</span>)</button>
+                        </div>
 
-    <p>
-        Com inovação, tecnologia e grandes atletas como Michael Jordan,
-        Cristiano Ronaldo e Serena Williams, a Nike tornou-se uma das
-        maiores empresas esportivas do planeta.
-    </p>
-</section>
+                    </div>
 
-<section id="tenis" class="card">
-    <h2>Tênis Mais Famosos</h2>
+                    <div class="graffiti-wall" id="wall">
+                        <h3>MURAL DE GRAFITE (DEIXE SUA TAG)</h3>
+                        <div class="wall-display" id="wallDisplay">
+                            &gt; [CYBER_BOY_2000]: NIKE SHOX É O MELHOR!<br>
+                            &gt; [GRAFFITI_KING]: BLUE & SILVER VIBES... ⚡
+                        </div>
+                        <input type="text" id="tagInput" class="graffiti-input" placeholder="Sua tag ou mensagem..." maxlength="40">
+                        <button class="spray-btn" onclick="addGraffiti()">SPRAY!</button>
+                    </div>
 
-    <div class="tenis">
-        <h3>Air Force 1</h3>
-        <p>
-            Lançado em 1982, tornou-se um dos tênis casuais mais vendidos
-            da história.
-        </p>
+                </main>
+            </div>
+
+            <footer>
+                <p>Designed for Internet Explorer 6.0 | Resolução Recomendada: 1024x768</p>
+                <div>VISITANTE Nº: <span class="counter">004291</span></div>
+                <p style="font-size: 12px; margin-top: 10px; color: #64748b;">
+                    © 2000-2004 Nike Y2K Fan Base. Não oficial. Just Do It.
+                </p>
+            </footer>
+
+        </div>
     </div>
 
-    <div class="tenis">
-        <h3>Air Jordan 1</h3>
-        <p>
-            Criado para Michael Jordan em 1985, revolucionou o mercado
-            dos tênis esportivos e colecionáveis.
-        </p>
-    </div>
+    <script>
+        // Função para aumentar o contador de Hype
+        function addHype(button) {
+            const countSpan = button.querySelector('.count');
+            let currentCount = parseInt(countSpan.innerText);
+            countSpan.innerText = currentCount + 1;
+            
+            // Efeito visual rápido
+            button.style.transform = "scale(1.2)";
+            setTimeout(() => {
+                button.style.transform = "scale(1)";
+            }, 150);
+        }
 
-    <div class="tenis">
+        // Função para adicionar mensagens no Mural de Grafite
+        function addGraffiti() {
+            const input = document.getElementById('tagInput');
+            const display = document.getElementById('wallDisplay');
+            
+            if (input.value.trim() !== "") {
+                const newTag = document.createElement('div');
+                // Formatação retrô
+                newTag.innerHTML = `&gt; [ANÔNIMO_${Math.floor(Math.random() * 900 + 100)}]: ${escapeHtml(input.value)}`;
+                display.appendChild(newTag);
+                
+                // Limpa o input e faz rolar para baixo
+                input.value = "";
+                display.scrollTop = display.scrollHeight;
+            }
+        }
 
-        <div class="tenis">
-    <img src="img/airmax95.jpeg" alt="Nike Air Max 95">
-    <h3>Nike Air Max 95</h3>
-    <p>
-        Lançado em 1995 e criado por Sergio Lozano, o Air Max 95 ficou
-        famoso pelas camadas inspiradas na anatomia humana e pelo Air
-        visível na parte dianteira e traseira do solado.
-    </p>
-</div>
-        <h3>Nike Air Max</h3>
-        <p>
-            Famoso pela tecnologia Air visível, oferecendo conforto e um
-            design inovador.
-        </p>
-    </div>
+        // Prevenção simples contra código malicioso no texto inserido
+        function escapeHtml(text) {
+            return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        }
 
-    <div class="tenis">
-        <h3>Nike Dunk</h3>
-        <p>
-            Originalmente criado para o basquete, tornou-se um dos modelos
-            mais populares da moda urbana.
-        </p>
-    </div>
-</section>
-
-<section id="curiosidades" class="card">
-    <h2>Curiosidades</h2>
-
-    <ul>
-        <li>🏆 O slogan "Just Do It" surgiu em 1988.</li>
-        <li>✔️ O logotipo Swoosh custou apenas US$ 35.</li>
-        <li>🌍 A Nike vende produtos em mais de 170 países.</li>
-        <li>👟 O Air Jordan é uma das linhas mais lucrativas do mundo.</li>
-    </ul>
-</section>
-
-</main>
-
-<footer>
-    <p>© 2026 - Blog História da Nike</p>
-</footer>
-
+        // Efeito sonoro simulado (Web Audio API) ao clicar no áudio
+        function playSwooshSound() {
+            const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(800, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(100, audioCtx.currentTime + 0.15);
+            
+            gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
+            
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            
+            osc.start();
+            osc.stop(audioCtx.currentTime + 0.15);
+        }
+    </script>
 </body>
 </html>
