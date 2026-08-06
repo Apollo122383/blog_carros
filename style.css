@@ -1,4 +1,98 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.7;
+}
+
 header{
-    background-color: rgb(0, 0, 0);
-    width:100%
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff3c00;
+}
+
+main{
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color:#000;
+    margin-bottom:15px;
+    border-left:6px solid #ff3c00;
+    padding-left:10px;
+}
+
+.tenis{
+    margin-top:20px;
+    padding:15px;
+    border-left:5px solid #000;
+    background:#fafafa;
+    transition:.3s;
+}
+
+.tenis:hover{
+    transform:translateX(10px);
+    background:#eeeeee;
+}
+
+.tenis h3{
+    color:#ff3c00;
+    margin-bottom:8px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
 }
