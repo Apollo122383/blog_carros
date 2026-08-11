@@ -3,107 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>~*~ DiáRiO Do AgRoTaIgO ~*~ [O Mais Cuiúdo da Web]</title>
+    <title>~*~ BLOG DO TRABALHADOR RAIZ :: Mecânica, Agro & Obra ~*~</title>
     <style>
         /* ======================================================
-           ESTILO ANOS 2000 (Y2K / BLOGSPOT / AGRO CUIÚDO)
+           ESTILO ANOS 2000 (Y2K / GEOCITIES / BLOGSPOT RETRÔ)
            ====================================================== */
         * {
             box-sizing: border-box;
         }
 
         body {
-            background-color: #2b1d0c; /* Tom de terra */
-            background-image: linear-gradient(0deg, #1f1407 25%, #2b1d0c 25%, #2b1d0c 50%, #1f1407 50%, #1f1407 75%, #2b1d0c 75%, #2b1d0c 100%);
-            background-size: 8px 8px;
+            background-color: #1a1a1a;
+            /* Fundo quadriculado/texturizado retrô */
+            background-image: linear-gradient(0deg, #111 25%, #1a1a1a 25%, #1a1a1a 50%, #111 50%, #111 75%, #1a1a1a 75%, #1a1a1a 100%);
+            background-size: 6px 6px;
             font-family: "Courier New", Courier, monospace, sans-serif;
             color: #000000;
             margin: 0;
-            padding: 20px;
-        }
-
-        /* Container Principal */
-        .container {
-            max-width: 850px;
-            margin: 0 auto;
-            background-color: #f4e8c1; /* Cor de pergaminho/palha */
-            border: 4px double #8b4513;
             padding: 15px;
-            box-shadow: 10px 10px 0px #000000;
         }
 
-        /* Cabeçalho */
+        /* Container estilo caixa amarela/industrial da época */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ebd7a8; /* Tom de palha/papel antigo */
+            border: 4px ridge #8b4513;
+            padding: 12px;
+            box-shadow: 8px 8px 0px #000000;
+        }
+
+        /* Cabeçalho do Blog */
         header {
-            background: linear-gradient(to bottom, #8b4513, #5c2e0b);
-            color: #ffe4b5;
+            background: linear-gradient(to bottom, #d2691e, #8b0000);
+            color: #ffffff;
             text-align: center;
             padding: 15px;
-            border: 2px solid #000;
+            border: 3px double #000;
             margin-bottom: 15px;
         }
 
         header h1 {
-            font-size: 28px;
-            margin: 10px 0 5px 0;
+            font-size: 26px;
+            margin: 8px 0;
             text-shadow: 2px 2px #000;
             letter-spacing: 2px;
-            color: #ffffff;
+            color: #fff8dc;
         }
 
         .subtitle {
             font-style: italic;
             font-size: 13px;
             color: #ffd700;
-            margin: 5px 0 0 0;
+            margin: 0;
         }
 
+        /* Letreiro Marquee Anos 2000 */
         .marquee-box {
             background-color: #000000;
-            color: #00ff00; /* Verde terminal clássico */
+            color: #00ff00; /* Verde Terminal */
             font-family: monospace;
+            font-size: 13px;
             font-weight: bold;
-            border: 1px solid #8b4513;
+            border: 2px inset #8b4513;
             padding: 4px;
+            margin-bottom: 10px;
         }
 
-        /* Layout em Colunas */
+        /* Layout Principal em 2 Colunas */
         .main-content {
             display: flex;
-            gap: 15px;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
         main {
             flex: 2;
-            min-width: 280px;
+            min-width: 290px;
         }
 
         .sidebar {
             flex: 1;
-            min-width: 220px;
+            min-width: 230px;
         }
 
-        /* Caixas de Post e Widgets */
+        /* Caixas de Posts e Widgets Estilo Windows 98 / Blogspot */
         .post, .widget {
-            background-color: #fff8dc;
+            background-color: #fffdf0;
             border: 2px inset #8b4513;
-            padding: 12px;
+            padding: 10px;
             margin-bottom: 15px;
         }
 
         .post h2, .widget h3 {
-            background-color: #8b4513;
+            background: linear-gradient(to right, #8b4513, #a0522d);
             color: #ffffff;
-            font-size: 14px;
-            margin: -12px -12px 10px -12px;
-            padding: 6px 10px;
+            font-size: 13px;
+            margin: -10px -10px 10px -10px;
+            padding: 6px 8px;
             text-transform: uppercase;
             letter-spacing: 1px;
+            border-bottom: 1px solid #000;
         }
 
-        .post-date {
-            font-size: 11px;
-            color: #555;
+        .post-meta {
+            font-size: 10px;
+            color: #666;
+            margin-bottom: 8px;
         }
 
         .dashed {
@@ -112,24 +118,30 @@
             margin: 10px 0;
         }
 
-        .post-footer {
-            margin-top: 15px;
-            padding-top: 8px;
-            border-top: 1px solid #d2b48c;
+        .post p {
             font-size: 12px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .post-footer {
+            margin-top: 12px;
+            padding-top: 6px;
+            border-top: 1px solid #d2b48c;
+            font-size: 11px;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
-        /* Elementos da Sidebar */
+        /* Elementos Rústicos da Sidebar */
         .profile-pic {
-            font-size: 48px;
+            font-size: 40px;
             text-align: center;
-            background-color: #e6d2b5;
-            border: 1px solid #8b4513;
-            margin-bottom: 10px;
-            padding: 10px;
+            background-color: #d2b48c;
+            border: 2px solid #8b4513;
+            margin-bottom: 8px;
+            padding: 8px;
         }
 
         .counter {
@@ -139,28 +151,29 @@
             font-size: 22px;
             font-weight: bold;
             text-align: center;
-            letter-spacing: 4px;
-            padding: 5px;
+            letter-spacing: 5px;
+            padding: 4px;
             border: 2px inset #fff;
         }
 
         .widget ul {
             list-style-type: square;
-            padding-left: 20px;
+            padding-left: 18px;
             margin: 5px 0;
+            font-size: 12px;
         }
 
         .widget li {
-            margin-bottom: 5px;
+            margin-bottom: 6px;
         }
 
-        /* Recados / Livro de Visitas */
+        /* Livro de Visitas / Recados */
         .guestbook-item {
             background-color: #f5ece0;
-            border: 1px solid #d2b48c;
-            padding: 8px;
-            margin-top: 8px;
-            font-size: 12px;
+            border: 1px solid #c0a080;
+            padding: 6px;
+            margin-top: 6px;
+            font-size: 11px;
         }
 
         .guestbook-item b {
@@ -174,7 +187,7 @@
             border-left: 2px solid #fff;
             border-right: 2px solid #404040;
             border-bottom: 2px solid #404040;
-            padding: 4px 10px;
+            padding: 3px 8px;
             font-size: 11px;
             font-weight: bold;
             font-family: sans-serif;
@@ -190,15 +203,15 @@
 
         input[type="text"], textarea {
             width: 100%;
-            padding: 4px;
+            padding: 3px;
             border: 2px inset #8b4513;
             background-color: #fff;
             font-family: inherit;
-            font-size: 12px;
-            margin-bottom: 6px;
+            font-size: 11px;
+            margin-bottom: 5px;
         }
 
-        /* Links */
+        /* Links Estilo Y2K */
         a {
             color: #8b0000;
             text-decoration: underline;
@@ -206,22 +219,22 @@
         }
 
         a:hover {
-            color: #ff4500;
+            color: #000;
             background-color: #ffff00;
         }
 
         /* Rodapé */
         footer {
             text-align: center;
-            font-size: 11px;
+            font-size: 10px;
             margin-top: 15px;
-            border-top: 1px solid #8b4513;
+            border-top: 2px solid #8b4513;
             padding-top: 10px;
-            color: #5c2e0b;
+            color: #333;
         }
 
         .badge-bar {
-            margin-top: 10px;
+            margin-top: 8px;
             text-align: center;
         }
 
@@ -230,7 +243,7 @@
             background-color: #000;
             color: #fff;
             font-size: 9px;
-            padding: 2px 5px;
+            padding: 2px 4px;
             border: 1px solid #8b4513;
             margin: 2px;
             font-family: sans-serif;
@@ -240,58 +253,81 @@
 <body>
 
     <div class="container">
+        <div class="marquee-box">
+            <marquee behavior="scroll" direction="left" scrollamount="4">
+                🛠️ BEM-VINDO AO PORTAL DO TRABALHADOR RAIZ!! MECÂNICA, AGRO, PEDREIROS E PROFISSÕES!! DEIXE SEU RECADO NO LIVRO DE VISITAS!! 🚜🧱🔧
+            </marquee>
+        </div>
+
         <header>
-            <div class="marquee-box">
-                <marquee behavior="scroll" direction="left" scrollamount="4">
-                    🤠 BEM-VINDO(A) AO BLOG DO AGROTAIGO!! O MAIS CUIÚDO DA WEB!! AJEITA O CHAPÉU, TOMA UM MATE E DEIXA SEU RECADO!! 🌾🚜
-                </marquee>
-            </div>
-            <h1>★ AgRoTaIgO_OfIcIaL ★</h1>
-            <p class="subtitle">"No poeirão da lida, no rastejo do gado e na batida do vanerão!"</p>
+            <h1>⚙️ PORTAL DA GRAXA, DA ROÇA E DA OBRA 🏗️</h1>
+            <p class="subtitle">"Saber é honra, trabalho é arte: De motor V8 a traço de concreto 3 por 1!"</p>
         </header>
 
         <div class="main-content">
             <main>
                 <article class="post">
-                    <h2>:: Lida pesada no campo & Muchila no ombro ::</h2>
-                    <span class="post-date">Postado em: 11/08/2006 às 14:32 | Categoria: Cuiudagem</span>
+                    <h2>:: MECÂNICA: Regular Carburador e Ignicao no Ouvido ::</h2>
+                    <div class="post-meta">Postado por: <b>Mestre_Tonho_Graxa</b> em 14/05/2006 às 10:15 | Categoria: Mecânica Diesel/Gasolina</div>
                     <hr class="dashed">
-                    <p>Fala, gurizada da web!! 🌾🤠</p>
-                    <p>Hoje o dia começou cedo por aqui. 05:00 da manhã já tava de pé tomando aquele mate chimarrão bem amargo pra acender os motores. O sol nem tinha despontado e a gente já tava na lida com o gado no mangueirão.</p>
-                    <p>Mais tarde peguei a camionete cheia de poeira e rodei as estradas de terra ouvindo aquele modão suspirado no rádio AM. Não tem nada melhor que o cheiro de terra molhada e o ronco do motor no campo!</p>
-                    <p>Deixa um comentário aí no meu livro de visitas se vc tbm é do agro! Tmj!!</p>
+                    <p>Fala, rapaziada das oficinas! Hoje o assunto é carburador Solex e regulagem de válvulas do Willys e da C-10. Quem é da antiga sabe que não precisa de scanner de computador pra acertar a mistura ar-combustível!</p>
+                    <p>O segredo tá em ouvir o sopro do filtro de ar e ajustar a agulha da giclagem devagarzinho até o motor arredondar sem engasgar. Se o motor MWM do trator tiver batendo fumaça preta, confira o bico injetor antes de abrir o cabeçote!</p>
                     <div class="post-footer">
-                        <span>Escrito por: <b>AgroTaigo</b></span>
-                        <button id="like-btn" onclick="darLike()">♥ Curtir (<span id="like-count">12</span>)</button>
+                        <span>Tag: #MecanicaRaiz #Carburador #Graxa</span>
+                        <button onclick="curtirPost(this)">♥ Curtir (<span class="count">18</span>)</button>
                     </div>
                 </article>
 
                 <article class="post">
-                    <h2>:: Preparando pro Baile de Fim de Semana ::</h2>
-                    <span class="post-date">Postado em: 08/08/2006 às 21:15 | Categoria: Festa & Farra</span>
+                    <h2>:: AGRO: Manutencao de Trator e Preparo do Solo ::</h2>
+                    <span class="post-meta">Postado por: <b>Agro_Ze_Do_Chapeu</b> em 12/05/2006 às 16:40 | Categoria: Agropecuária & Campo</span>
                     <hr class="dashed">
-                    <p>Sexta-feira promete, tchê! Bota engraxada, fivela brilhando e a boina bem ajeitada. Vamos baixar no salão de baile da comunidade pra dançar aquele vanerão até gastar a sola da bota.</p>
-                    <p>Quem vai colar por lá? Manda recado no chat!! 🎶🍻</p>
+                    <p>Companheiros da roça, a lida não para! O tempo tá firme e já tamo ajustando a aradora pra virar a terra. Dica valiosa do mês: sempre lubrifique a tomada de força do trator Massey Ferguson antes de ir pro campo!</p>
+                    <p>Na parte do gado, fiquem atentos à vacinação contra febre aftosa e o sal mineral no cocho. Cuidar da terra e dos animais é a profissão mais antiga e nobre que existe nesse Brasil!</p>
                     <div class="post-footer">
-                        <span>Escrito por: <b>AgroTaigo</b></span>
-                        <button onclick="alert('Valeu pelo apoio, companheiro!')">♥ Curtir (8)</button>
+                        <span>Tag: #AgroRico #TratorMassey #Campo</span>
+                        <button onclick="curtirPost(this)">♥ Curtir (<span class="count">25</span>)</button>
+                    </div>
+                </article>
+
+                <article class="post">
+                    <h2>:: OBRA: O Traço Perfeito do Concreto e O Prumo de Linha ::</h2>
+                    <span class="post-meta">Postado por: <b>Pedreiro_Geraldo_Nivel</b> em 09/05/2006 às 18:20 | Categoria: Construção Civil</span>
+                    <hr class="dashed">
+                    <p>Alô rapaziada da colher de pedreiro e da betoneira! Hoje vamos falar sobre estrutura. Pra fazer uma fundação reforçada que não trinca nunca, o traço ideal é 3 latas de areia, 3 de brita e 1 saco de cimento Campeão!</p>
+                    <p>Na hora de levantar a parede de tijolo baiano, nunca confie só no olho: use a mangueira de nível cheia d'água sem bolhas e o prumo de chumbo bem zerado na quina da coluna. Obra bem feita é obra no prumo!</p>
+                    <div class="post-footer">
+                        <span>Tag: #PedreiroRaiz #ObraSegura #Betoneira</span>
+                        <button onclick="curtirPost(this)">♥ Curtir (<span class="count">31</span>)</button>
+                    </div>
+                </article>
+
+                <article class="post">
+                    <h2>:: PROFISSÕES: Homenagem ao Torneiro, Soldador e Eletricista ::</h2>
+                    <span class="post-meta">Postado por: <b>Trabalhador_BR</b> em 05/05/2006 às 11:00 | Categoria: Vocações & Profissões</span>
+                    <hr class="dashed">
+                    <p>Um salve para todos os profissionais da lida manual! O torneiro mecânico que fabrica peças do zero no micrômetro; o soldador que domina o eletrodo revestido 6013 no calor da máscara; e o eletricista que encara o alicate no padrão de entrada!</p>
+                    <p>São essas profissões que movem o país. Se você tem orgulho do seu trabalho duro, deixa o seu 'salve' nos comentários!</p>
+                    <div class="post-footer">
+                        <span>Tag: #Profissoes #Solda #Torneiro</span>
+                        <button onclick="curtirPost(this)">♥ Curtir (<span class="count">42</span>)</button>
                     </div>
                 </article>
 
                 <section class="post">
                     <h2>:: Livro de Visitas / Deixe seu Recado ::</h2>
-                    <form id="recado-form" onsubmit="adicionarRecado(event)">
-                        <input type="text" id="autor" placeholder="Seu Nome / Nick (ex: AgroBoy_06)" required>
-                        <textarea id="mensagem" rows="3" placeholder="Escreva seu recado aqui..." required></textarea>
+                    <form onsubmit="adicionarRecado(event)">
+                        <input type="text" id="autor" placeholder="Seu Nome / Apelido (ex: Tião da Solda)" required>
+                        <textarea id="mensagem" rows="3" placeholder="Deixe sua mensagem para a turma..." required></textarea>
                         <button type="submit">✍ ENVIAR RECADO</button>
                     </form>
                     <hr class="dashed">
                     <div id="lista-recados">
                         <div class="guestbook-item">
-                            <b>Pedrinho_Bruto:</b> Fala AgroTaigo! Blog massa demais véi, bota o link do meu blog nos parceiros aí! Tmj! 🤠
+                            <b>Chico_Eletricista:</b> Ótimo blog!! A dica do prumo salvou minha parede essa semana! Tmj rapaziada! ⚡
                         </div>
                         <div class="guestbook-item">
-                            <b>Aninha_Sertaneja:</b> Adorei o layout do blog!! Muito cuiúdo! Beijosss 🌾✨
+                            <b>Beto_Bombista:</b> Blog muito firme! Mecânica pesada na veia! Mandem abraço pra turma de Rio Claro! 🔧
                         </div>
                     </div>
                 </section>
@@ -299,115 +335,145 @@
 
             <aside class="sidebar">
                 <div class="widget">
-                    <h3>:: Meu Perfil ::</h3>
-                    <div class="profile-pic">🤠🌾</div>
-                    <p><b>Nome:</b> Taigo (AgroTaigo)</p>
-                    <p><b>Estilo:</b> Cuiúdo Raiz / AgroBoy</p>
-                    <p><b>Música:</b> Modão de Viola 🎶</p>
-                    <p><b>Status:</b> Na lida do campo 🚜</p>
-                    <p><b>Signo:</b> Touro 🐂</p>
+                    <h3>:: Criadores ::</h3>
+                    <div class="profile-pic">🛠️🚜</div>
+                    <p><b>Equipe:</b> Tonho, Zé & Geraldo</p>
+                    <p><b>Especialidade:</b> Motores, Roça e Obra</p>
+                    <p><b>Ferramenta:</b> Chave 13, Enxada e Colher</p>
+                    <p><b>Status:</b> Na lida pesada 🛠️</p>
                 </div>
 
                 <div class="widget">
-                    <h3>:: Som do Blog ::</h3>
-                    <button id="music-btn" onclick="toggleMusica()" style="width: 100%;">▶ Tocar Modão MIDI</button>
-                    <p style="font-size: 10px; text-align: center; margin-top: 5px; color: #555;">[Sertanejo_Raiz_2006.midi]</p>
+                    <h3>:: Som da Oficina ::</h3>
+                    <button id="music-btn" onclick="toggleMusica()" style="width:100%;">▶ Tocar Modão/Som de Motor</button>
+                    <p style="font-size:9px; text-align:center; margin-top:4px; color:#555;">[Som_Oficina_2006.midi]</p>
                 </div>
 
                 <div class="widget">
                     <h3>:: Contadô de Visitas ::</h3>
-                    <div class="counter" id="contador">004859</div>
+                    <div class="counter" id="contador">0084920</div>
                 </div>
 
                 <div class="widget">
-                    <h3>:: Meus Parceiros ::</h3>
+                    <h3>:: Enquete do Mês ::</h3>
+                    <p><b>Qual a melhor máquina?</b></p>
+                    <form onsubmit="votarEnquete(event)">
+                        <label><input type="radio" name="enquete" value="Massey"> Trator Massey Ferguson</label><br>
+                        <label><input type="radio" name="enquete" value="Fusca"> Fusca 1300 com Carburador</label><br>
+                        <label><input type="radio" name="enquete" value="Betoneira"> Betoneira 400 Litros</label><br>
+                        <label><input type="radio" name="enquete" value="Torno"> Torno Mecânico Nardini</label><br><br>
+                        <button type="submit">VOTAR!</button>
+                    </form>
+                </div>
+
+                <div class="widget">
+                    <h3>:: Parceiros da Web ::</h3>
                     <ul>
-                        <li><a href="#" onclick="alert('Link externo simulado!')"># Blog Do Sertão</a></li>
-                        <li><a href="#" onclick="alert('Link externo simulado!')"># Fã Clube MTR</a></li>
-                        <li><a href="#" onclick="alert('Link externo simulado!')"># Baile de Galpão Web</a></li>
-                        <li><a href="#" onclick="alert('Link externo simulado!')"># Portal do Agronegócio</a></li>
+                        <li><a href="#" onclick="alert('Link externo em manutenção!')"># Oficina & Cia Web</a></li>
+                        <li><a href="#" onclick="alert('Link externo em manutenção!')"># Guia do Pedreiro 2000</a></li>
+                        <li><a href="#" onclick="alert('Link externo em manutenção!')"># AgroSertão Brasil</a></li>
+                        <li><a href="#" onclick="alert('Link externo em manutenção!')"># Torneiros & Soldadores HP</a></li>
                     </ul>
                 </div>
 
                 <div class="widget">
-                    <h3>:: Horário da Lida ::</h3>
-                    <p id="relogio" style="font-weight: bold; text-align: center; font-size: 14px; color: #8b4513;">00:00:00</p>
+                    <h3>:: Relógio do Ponto ::</h3>
+                    <p id="relogio" style="font-weight:bold; text-align:center; font-size:14px; color:#8b4513;">00:00:00</p>
                 </div>
             </aside>
         </div>
 
         <footer>
-            <p>© 2006 AgroTaigo - Todos os direitos reservados no estilo Cuiúdo.</p>
-            <p>Melhor visualizado em Internet Explorer 6.0 | Resolução 800x600 px 🖥️</p>
+            <p>© 2006 - Blog do Trabalhador Raiz. Todos os direitos reservados.</p>
+            <p>Feito para rodar em monitores CRT de 800x600 px no Internet Explorer 6.0 🖥️</p>
 
             <div class="badge-bar">
-                <span class="badge" style="background:#00f; color:#fff;">HTML 4.01</span>
-                <span class="badge" style="background:#800080; color:#fff;">BLOGSPOT</span>
-                <span class="badge" style="background:#008000; color:#fff;">AGRO_RAIZ</span>
-                <span class="badge" style="background:#ff8c00; color:#fff;">MSN ONLINE</span>
+                <span class="badge" style="background:#000080;">HTML 4.01</span>
+                <span class="badge" style="background:#008000;">AGRO_RAIZ</span>
+                <span class="badge" style="background:#b8860b;">MECANICA_V8</span>
+                <span class="badge" style="background:#8b0000;">MSN: ONLINE</span>
             </div>
         </footer>
     </div>
 
     <script>
-        // Alerta retrô de boas-vindas ao carregar a página
+        // Alerta de boas-vindas Y2K ao abrir o blog
         window.onload = function() {
-            alert("🤠 BEM-VINDO AO BLOG DO AGROTAIGO! 🌾\n\nPrepare o chimarrão e curta o blog mais cuiúdo da internet!");
+            alert("🔧 BEM-VINDO AO BLOG DO TRABALHADOR RAIZ! 🚜\n\nAqui tem graxa, terra, concreto e muita dedicação!");
             atualizarRelogio();
             setInterval(atualizarRelogio, 1000);
         };
 
-        // Contador de Curtidas
-        let curtidas = 12;
-        function darLike() {
-            curtidas++;
-            document.getElementById("like-count").innerText = curtidas;
-            alert("Valeu pelo apoio e pela curtida, companheiro(a)! 🤠🌾");
+        // Função de curtir cada post individualmente
+        function curtirPost(btn) {
+            const countSpan = btn.querySelector('.count');
+            let atual = parseInt(countSpan.innerText);
+            atual++;
+            countSpan.innerText = atual;
+            alert("Valeu pelo apoio ao trabalho duro, companheiro! 🛠️");
         }
 
-        // Simulador de Player de Música MIDI
+        // Tocar / Pausar som simulado
         let tocando = false;
         function toggleMusica() {
             const btn = document.getElementById("music-btn");
             if (!tocando) {
-                btn.innerHTML = "⏸ Pausar Modão";
+                btn.innerHTML = "⏸ Pausar Som MIDI";
                 btn.style.backgroundColor = "#90ee90";
-                alert("🔊 Tocando: Sertanejo_Raiz_2006.midi\n(Aumente o som das caixinhas de som!)");
+                alert("🔊 Tocando: Modão do Trabalhador & Barulho de V8.midi");
                 tocando = true;
             } else {
-                btn.innerHTML = "▶ Tocar Modão MIDI";
+                btn.innerHTML = "▶ Tocar Modão/Som de Motor";
                 btn.style.backgroundColor = "#d4d0c8";
                 tocando = false;
             }
         }
 
-        // Adicionar Recado no Livro de Visitas dinamicamente
+        // Adicionar recados no Livro de Visitas dinamicamente
         function adicionarRecado(event) {
             event.preventDefault();
             const autor = document.getElementById("autor").value;
             const mensagem = document.getElementById("mensagem").value;
             const lista = document.getElementById("lista-recados");
 
-            const novoRecado = document.createElement("div");
-            novoRecado.className = "guestbook-item";
-            novoRecado.innerHTML = `<b>${autor}:</b> ${mensagem}`;
+            const novoItem = document.createElement("div");
+            novoItem.className = "guestbook-item";
+            novoItem.innerHTML = `<b>${autor}:</b> ${mensagem}`;
 
-            lista.insertBefore(novoRecado, lista.firstChild);
+            lista.insertBefore(novoItem, lista.firstChild);
 
             document.getElementById("autor").value = "";
             document.getElementById("mensagem").value = "";
-            alert("Recado postado com sucesso! Tmj!! 🚜");
+            alert("Recado registrado com sucesso no livro de visitas! Tmj!");
         }
 
-        // Relógio digital no widget
+        // Votação da Enquete da Sidebar
+        function votarEnquete(event) {
+            event.preventDefault();
+            const opcoes = document.getElementsByName("enquete");
+            let selecionado = "";
+            for (let op of opcoes) {
+                if (op.checked) {
+                    selecionado = op.value;
+                    break;
+                }
+            }
+            if (selecionado) {
+                alert("Voto computado com sucesso na opção: " + selecionado + "!\nObrigado por participar!");
+            } else {
+                alert("Por favor, selecione uma opção antes de votar!");
+            }
+        }
+
+        // Relógio digital no widget da barra lateral
         function atualizarRelogio() {
             const agora = new Date();
             const horas = String(agora.getHours()).padStart(2, '0');
             const minutos = String(agora.getMinutes()).padStart(2, '0');
             const segundos = String(agora.getSeconds()).padStart(2, '0');
-            const el = document.getElementById("relogio");
-            if (el) {
-                el.innerText = `${horas}:${minutos}:${segundos}`;
+            const relogioEl = document.getElementById("relogio");
+            if (relogioEl) {
+                relogioEl.innerText = `${horas}:${minutos}:${segundos}`;
             }
         }
     </script>
