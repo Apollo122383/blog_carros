@@ -3,399 +3,412 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>★ NIKE Y2K ZONE - KICKS & GRAFFITI ★</title>
-    
-    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Permanent+Marker&family=VT323&display=swap" rel="stylesheet">
-
+    <title>~*~ DiáRiO Do AgRoTaIgO ~*~ [O Mais Cuiúdo da Web]</title>
     <style>
-        /* === ESTILOS GERAIS (Y2K / ESTÉTICA ANOS 2000) === */
+        /* ======================================================
+           ESTILO ANOS 2000 (Y2K / BLOGSPOT / AGRO CUIÚDO)
+           ====================================================== */
         * {
             box-sizing: border-box;
-            cursor: url('https://cur.cursors-4u.net/symbols/sym-1/sym49.cur'), auto; /* Cursor retrô fallback */
         }
 
         body {
-            background-color: #050b14;
-            background-image: 
-                radial-gradient(circle at 50% 50%, #1a365d 0%, #000 100%),
-                linear-gradient(0deg, rgba(0, 162, 255, 0.1) 1px, transparent 1px);
-            background-size: 100% 100%, 100% 4px; /* Efeito linhas de TV CRT */
-            color: #e0f2fe;
-            font-family: 'VT323', monospace;
-            font-size: 20px;
+            background-color: #2b1d0c; /* Tom de terra */
+            background-image: linear-gradient(0deg, #1f1407 25%, #2b1d0c 25%, #2b1d0c 50%, #1f1407 50%, #1f1407 75%, #2b1d0c 75%, #2b1d0c 100%);
+            background-size: 8px 8px;
+            font-family: "Courier New", Courier, monospace, sans-serif;
+            color: #000000;
             margin: 0;
             padding: 20px;
         }
 
-        /* Container Principal com Estilo Prateado Metálico */
-        .wrapper {
-            max-width: 900px;
+        /* Container Principal */
+        .container {
+            max-width: 850px;
             margin: 0 auto;
-            background: linear-gradient(135deg, #8a9ba8 0%, #dbeafe 50%, #475569 100%);
-            padding: 5px;
-            border: 4px outset #94a3b8;
-            box-shadow: 0 0 20px rgba(0, 162, 255, 0.6), inset 0 0 15px rgba(255, 255, 255, 0.8);
+            background-color: #f4e8c1; /* Cor de pergaminho/palha */
+            border: 4px double #8b4513;
+            padding: 15px;
+            box-shadow: 10px 10px 0px #000000;
         }
 
-        .main-content {
-            background-color: #0b1329;
-            border: 2px inset #64748b;
-            padding: 20px;
-        }
-
-        /* Marquise / Banners Deslizantes Clássicos */
-        marquee {
-            background: linear-gradient(90deg, #1e40af, #0284c7, #1e40af);
-            color: #ffffff;
-            font-family: 'Press Start 2P', cursive;
-            font-size: 12px;
-            padding: 8px;
-            border: 2px solid #93c5fd;
-            text-shadow: 2px 2px #000;
-            margin-bottom: 20px;
-        }
-
-        /* Cabeçalho & Logo Grafite */
+        /* Cabeçalho */
         header {
+            background: linear-gradient(to bottom, #8b4513, #5c2e0b);
+            color: #ffe4b5;
             text-align: center;
-            border-bottom: 3px dashed #38bdf8;
-            padding-bottom: 15px;
-            margin-bottom: 20px;
+            padding: 15px;
+            border: 2px solid #000;
+            margin-bottom: 15px;
         }
 
-        .graffiti-title {
-            font-family: 'Permanent Marker', cursive;
-            font-size: 58px;
-            color: #38bdf8;
-            text-shadow: 
-                3px 3px 0px #000,
-                -2px -2px 0px #fff,
-                0px 0px 15px #0284c7;
-            transform: rotate(-3deg);
-            margin: 10px 0;
-            display: inline-block;
-        }
-
-        .tagline {
-            color: #cbd5e1;
+        header h1 {
+            font-size: 28px;
+            margin: 10px 0 5px 0;
+            text-shadow: 2px 2px #000;
             letter-spacing: 2px;
+            color: #ffffff;
         }
 
-        /* Layout de Colunas (Estilo Tabela / 2000s) */
-        .layout-grid {
-            display: grid;
-            grid-template-columns: 200px 1fr;
-            gap: 20px;
+        .subtitle {
+            font-style: italic;
+            font-size: 13px;
+            color: #ffd700;
+            margin: 5px 0 0 0;
         }
 
-        @media (max-width: 650px) {
-            .layout-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-
-        /* Menu Lateral Metálico */
-        aside {
-            background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
-            border: 3px double #38bdf8;
-            padding: 10px;
-        }
-
-        aside h3 {
-            font-family: 'Press Start 2P', cursive;
-            font-size: 10px;
-            color: #93c5fd;
-            border-bottom: 2px solid #38bdf8;
-            padding-bottom: 5px;
-            text-align: center;
-        }
-
-        .nav-btn {
-            display: block;
-            width: 100%;
-            background: linear-gradient(180deg, #cbd5e1 0%, #64748b 100%);
-            color: #0f172a;
-            font-family: 'Press Start 2P', cursive;
-            font-size: 9px;
-            text-align: center;
-            padding: 10px 5px;
-            margin: 8px 0;
-            text-decoration: none;
-            border: 2px outset #f1f5f9;
+        .marquee-box {
+            background-color: #000000;
+            color: #00ff00; /* Verde terminal clássico */
+            font-family: monospace;
             font-weight: bold;
+            border: 1px solid #8b4513;
+            padding: 4px;
         }
 
-        .nav-btn:hover {
-            background: #38bdf8;
-            color: #fff;
-            border-style: inset;
-            box-shadow: 0 0 10px #38bdf8;
-        }
-
-        /* Galeria de Tênis Interativa */
-        .sneaker-section {
-            background: rgba(15, 23, 42, 0.8);
-            border: 2px solid #1e40af;
-            padding: 15px;
-        }
-
-        .sneaker-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        /* Layout em Colunas */
+        .main-content {
+            display: flex;
             gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        main {
+            flex: 2;
+            min-width: 280px;
+        }
+
+        .sidebar {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        /* Caixas de Post e Widgets */
+        .post, .widget {
+            background-color: #fff8dc;
+            border: 2px inset #8b4513;
+            padding: 12px;
+            margin-bottom: 15px;
+        }
+
+        .post h2, .widget h3 {
+            background-color: #8b4513;
+            color: #ffffff;
+            font-size: 14px;
+            margin: -12px -12px 10px -12px;
+            padding: 6px 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .post-date {
+            font-size: 11px;
+            color: #555;
+        }
+
+        .dashed {
+            border: 0;
+            border-top: 1px dashed #8b4513;
+            margin: 10px 0;
+        }
+
+        .post-footer {
             margin-top: 15px;
+            padding-top: 8px;
+            border-top: 1px solid #d2b48c;
+            font-size: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
 
-        .sneaker-card {
-            background: linear-gradient(145deg, #1e293b, #0f172a);
-            border: 2px solid #475569;
-            padding: 10px;
+        /* Elementos da Sidebar */
+        .profile-pic {
+            font-size: 48px;
             text-align: center;
-            transition: transform 0.2s, border-color 0.2s;
-        }
-
-        .sneaker-card:hover {
-            transform: scale(1.05);
-            border-color: #38bdf8;
-            box-shadow: 0 0 15px rgba(56, 189, 248, 0.4);
-        }
-
-        .sneaker-card img {
-            width: 100%;
-            height: 120px;
-            object-fit: contain;
-            background: radial-gradient(circle, #334155 0%, transparent 70%);
-            border-bottom: 1px solid #334155;
-            margin-bottom: 8px;
-        }
-
-        .sneaker-card h4 {
-            margin: 5px 0;
-            color: #e2e8f0;
-            font-size: 18px;
-        }
-
-        /* Botão Interativo */
-        .like-btn {
-            background: linear-gradient(180deg, #38bdf8 0%, #1d4ed8 100%);
-            border: 2px outset #93c5fd;
-            color: white;
-            padding: 5px 10px;
-            font-family: 'VT323', monospace;
-            font-size: 16px;
-            cursor: pointer;
-            margin-top: 5px;
-        }
-
-        .like-btn:active {
-            border-style: inset;
-        }
-
-        /* Area de Grafite Interativo / Recados */
-        .graffiti-wall {
-            margin-top: 25px;
-            background: #000;
-            border: 2px dashed #38bdf8;
-            padding: 15px;
-        }
-
-        .graffiti-wall h3 {
-            font-family: 'Permanent Marker', cursive;
-            color: #38bdf8;
-            font-size: 24px;
-            margin-top: 0;
-        }
-
-        .wall-display {
-            background: #090d16;
-            border: 1px solid #1e3a8a;
-            min-height: 80px;
-            padding: 10px;
+            background-color: #e6d2b5;
+            border: 1px solid #8b4513;
             margin-bottom: 10px;
-            color: #00ffcc;
-            font-family: 'VT323', monospace;
-            font-size: 22px;
-            word-break: break-all;
-        }
-
-        .graffiti-input {
-            width: calc(100% - 90px);
-            padding: 8px;
-            background: #0f172a;
-            border: 1px solid #38bdf8;
-            color: #fff;
-            font-family: 'VT323', monospace;
-            font-size: 18px;
-        }
-
-        .spray-btn {
-            width: 80px;
-            padding: 8px;
-            background: #2563eb;
-            border: 2px outset #60a5fa;
-            color: white;
-            font-family: 'Press Start 2P', cursive;
-            font-size: 9px;
-            cursor: pointer;
-        }
-
-        /* Rodapé com GIF/Contador */
-        footer {
-            margin-top: 20px;
-            text-align: center;
-            border-top: 2px solid #334155;
-            padding-top: 15px;
-            font-size: 16px;
-            color: #94a3b8;
+            padding: 10px;
         }
 
         .counter {
+            background-color: #000;
+            color: #ff0000;
+            font-family: "Courier New", monospace;
+            font-size: 22px;
+            font-weight: bold;
+            text-align: center;
+            letter-spacing: 4px;
+            padding: 5px;
+            border: 2px inset #fff;
+        }
+
+        .widget ul {
+            list-style-type: square;
+            padding-left: 20px;
+            margin: 5px 0;
+        }
+
+        .widget li {
+            margin-bottom: 5px;
+        }
+
+        /* Recados / Livro de Visitas */
+        .guestbook-item {
+            background-color: #f5ece0;
+            border: 1px solid #d2b48c;
+            padding: 8px;
+            margin-top: 8px;
+            font-size: 12px;
+        }
+
+        .guestbook-item b {
+            color: #8b4513;
+        }
+
+        /* Botões Estilo Windows 98/2000 */
+        button, input[type="submit"] {
+            background-color: #d4d0c8;
+            border-top: 2px solid #fff;
+            border-left: 2px solid #fff;
+            border-right: 2px solid #404040;
+            border-bottom: 2px solid #404040;
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: bold;
+            font-family: sans-serif;
+            cursor: pointer;
+        }
+
+        button:active, input[type="submit"]:active {
+            border-top: 2px solid #404040;
+            border-left: 2px solid #404040;
+            border-right: 2px solid #fff;
+            border-bottom: 2px solid #fff;
+        }
+
+        input[type="text"], textarea {
+            width: 100%;
+            padding: 4px;
+            border: 2px inset #8b4513;
+            background-color: #fff;
+            font-family: inherit;
+            font-size: 12px;
+            margin-bottom: 6px;
+        }
+
+        /* Links */
+        a {
+            color: #8b0000;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #ff4500;
+            background-color: #ffff00;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            font-size: 11px;
+            margin-top: 15px;
+            border-top: 1px solid #8b4513;
+            padding-top: 10px;
+            color: #5c2e0b;
+        }
+
+        .badge-bar {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        .badge {
             display: inline-block;
-            background: #000;
-            color: #00ff00;
-            padding: 2px 8px;
-            border: 1px solid #333;
-            font-family: monospace;
-            margin-top: 5px;
+            background-color: #000;
+            color: #fff;
+            font-size: 9px;
+            padding: 2px 5px;
+            border: 1px solid #8b4513;
+            margin: 2px;
+            font-family: sans-serif;
         }
     </style>
 </head>
 <body>
 
-    <div class="wrapper">
-        <div class="main-content">
-            
-            <marquee scrollamount="5">
-                ⚡ BEM-VINDO AO NIKE Y2K VAULT ⚡ OS MELHORES SNEAKERS DOS ANOS 2000 ⚡ AIR MAX 97 SILVER BULLET ⚡ SHOX R4 ⚡ AIR FORCE 1 ⚡ STREETWEAR CULTURE ⚡
-            </marquee>
-
-            <header>
-                <div class="graffiti-title">NIKE // STREET 2000</div>
-                <div class="tagline">[ PRATA & AZUL - THE METALLIC ERA ]</div>
-            </header>
-
-            <div class="layout-grid">
-                
-                <aside>
-                    <h3>NAVEGAÇÃO</h3>
-                    <a href="#gallery" class="nav-btn">KICKS</a>
-                    <a href="#wall" class="nav-btn">GRAFITE WALL</a>
-                    <a href="javascript:void(0)" class="nav-btn" onclick="playSwooshSound()">AUDIO ♫</a>
-                    
-                    <div style="text-align: center; margin-top: 20px;">
-                        <span style="font-size: 12px; color: #38bdf8;">ESTILO Y2K</span>
-                        <p style="font-size: 14px; color: #94a3b8;">Design futurista, bordas metálicas e a era de ouro dos tênis mola.</p>
-                    </div>
-                </aside>
-
-                <main class="sneaker-section" id="gallery">
-                    <h2 style="font-family: 'Permanent Marker', cursive; color: #93c5fd; margin-top:0;">
-                        ★ ICONIC KICKS (2000s)
-                    </h2>
-                    
-                    <div class="sneaker-grid">
-                        
-                        <div class="sneaker-card">
-                            <img src="https://images.officialkeebs.com/nike_shox_r4.png" alt="Nike Shox R4" onerror="this.src='https://via.placeholder.com/150/0b1329/38bdf8?text=Shox+R4+Silver'">
-                            <h4>Nike Shox R4</h4>
-                            <p style="font-size:14px; color:#94a3b8;">O clássico de molas prateado e azul.</p>
-                            <button class="like-btn" onclick="addHype(this)">🔥 Hype (+<span class="count">104</span>)</button>
-                        </div>
-
-                        <div class="sneaker-card">
-                            <img src="https://images.officialkeebs.com/nike_air_max_97.png" alt="Nike Air Max 97" onerror="this.src='https://via.placeholder.com/150/0b1329/38bdf8?text=Air+Max+97'">
-                            <h4>Air Max 97</h4>
-                            <p style="font-size:14px; color:#94a3b8;">Estética futurista metálica "Silver Bullet".</p>
-                            <button class="like-btn" onclick="addHype(this)">🔥 Hype (+<span class="count">88</span>)</button>
-                        </div>
-
-                        <div class="sneaker-card">
-                            <img src="https://images.officialkeebs.com/nike_air_force_1.png" alt="Nike Air Force 1" onerror="this.src='https://via.placeholder.com/150/0b1329/38bdf8?text=Air+Force+1'">
-                            <h4>Air Force 1 Low</h4>
-                            <p style="font-size:14px; color:#94a3b8;">Lenda do Hip-Hop e da cultura urbana.</p>
-                            <button class="like-btn" onclick="addHype(this)">🔥 Hype (+<span class="count">210</span>)</button>
-                        </div>
-
-                    </div>
-
-                    <div class="graffiti-wall" id="wall">
-                        <h3>MURAL DE GRAFITE (DEIXE SUA TAG)</h3>
-                        <div class="wall-display" id="wallDisplay">
-                            &gt; [CYBER_BOY_2000]: NIKE SHOX É O MELHOR!<br>
-                            &gt; [GRAFFITI_KING]: BLUE & SILVER VIBES... ⚡
-                        </div>
-                        <input type="text" id="tagInput" class="graffiti-input" placeholder="Sua tag ou mensagem..." maxlength="40">
-                        <button class="spray-btn" onclick="addGraffiti()">SPRAY!</button>
-                    </div>
-
-                </main>
+    <div class="container">
+        <header>
+            <div class="marquee-box">
+                <marquee behavior="scroll" direction="left" scrollamount="4">
+                    🤠 BEM-VINDO(A) AO BLOG DO AGROTAIGO!! O MAIS CUIÚDO DA WEB!! AJEITA O CHAPÉU, TOMA UM MATE E DEIXA SEU RECADO!! 🌾🚜
+                </marquee>
             </div>
+            <h1>★ AgRoTaIgO_OfIcIaL ★</h1>
+            <p class="subtitle">"No poeirão da lida, no rastejo do gado e na batida do vanerão!"</p>
+        </header>
 
-            <footer>
-                <p>Designed for Internet Explorer 6.0 | Resolução Recomendada: 1024x768</p>
-                <div>VISITANTE Nº: <span class="counter">004291</span></div>
-                <p style="font-size: 12px; margin-top: 10px; color: #64748b;">
-                    © 2000-2004 Nike Y2K Fan Base. Não oficial. Just Do It.
-                </p>
-            </footer>
+        <div class="main-content">
+            <main>
+                <article class="post">
+                    <h2>:: Lida pesada no campo & Muchila no ombro ::</h2>
+                    <span class="post-date">Postado em: 11/08/2006 às 14:32 | Categoria: Cuiudagem</span>
+                    <hr class="dashed">
+                    <p>Fala, gurizada da web!! 🌾🤠</p>
+                    <p>Hoje o dia começou cedo por aqui. 05:00 da manhã já tava de pé tomando aquele mate chimarrão bem amargo pra acender os motores. O sol nem tinha despontado e a gente já tava na lida com o gado no mangueirão.</p>
+                    <p>Mais tarde peguei a camionete cheia de poeira e rodei as estradas de terra ouvindo aquele modão suspirado no rádio AM. Não tem nada melhor que o cheiro de terra molhada e o ronco do motor no campo!</p>
+                    <p>Deixa um comentário aí no meu livro de visitas se vc tbm é do agro! Tmj!!</p>
+                    <div class="post-footer">
+                        <span>Escrito por: <b>AgroTaigo</b></span>
+                        <button id="like-btn" onclick="darLike()">♥ Curtir (<span id="like-count">12</span>)</button>
+                    </div>
+                </article>
 
+                <article class="post">
+                    <h2>:: Preparando pro Baile de Fim de Semana ::</h2>
+                    <span class="post-date">Postado em: 08/08/2006 às 21:15 | Categoria: Festa & Farra</span>
+                    <hr class="dashed">
+                    <p>Sexta-feira promete, tchê! Bota engraxada, fivela brilhando e a boina bem ajeitada. Vamos baixar no salão de baile da comunidade pra dançar aquele vanerão até gastar a sola da bota.</p>
+                    <p>Quem vai colar por lá? Manda recado no chat!! 🎶🍻</p>
+                    <div class="post-footer">
+                        <span>Escrito por: <b>AgroTaigo</b></span>
+                        <button onclick="alert('Valeu pelo apoio, companheiro!')">♥ Curtir (8)</button>
+                    </div>
+                </article>
+
+                <section class="post">
+                    <h2>:: Livro de Visitas / Deixe seu Recado ::</h2>
+                    <form id="recado-form" onsubmit="adicionarRecado(event)">
+                        <input type="text" id="autor" placeholder="Seu Nome / Nick (ex: AgroBoy_06)" required>
+                        <textarea id="mensagem" rows="3" placeholder="Escreva seu recado aqui..." required></textarea>
+                        <button type="submit">✍ ENVIAR RECADO</button>
+                    </form>
+                    <hr class="dashed">
+                    <div id="lista-recados">
+                        <div class="guestbook-item">
+                            <b>Pedrinho_Bruto:</b> Fala AgroTaigo! Blog massa demais véi, bota o link do meu blog nos parceiros aí! Tmj! 🤠
+                        </div>
+                        <div class="guestbook-item">
+                            <b>Aninha_Sertaneja:</b> Adorei o layout do blog!! Muito cuiúdo! Beijosss 🌾✨
+                        </div>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="sidebar">
+                <div class="widget">
+                    <h3>:: Meu Perfil ::</h3>
+                    <div class="profile-pic">🤠🌾</div>
+                    <p><b>Nome:</b> Taigo (AgroTaigo)</p>
+                    <p><b>Estilo:</b> Cuiúdo Raiz / AgroBoy</p>
+                    <p><b>Música:</b> Modão de Viola 🎶</p>
+                    <p><b>Status:</b> Na lida do campo 🚜</p>
+                    <p><b>Signo:</b> Touro 🐂</p>
+                </div>
+
+                <div class="widget">
+                    <h3>:: Som do Blog ::</h3>
+                    <button id="music-btn" onclick="toggleMusica()" style="width: 100%;">▶ Tocar Modão MIDI</button>
+                    <p style="font-size: 10px; text-align: center; margin-top: 5px; color: #555;">[Sertanejo_Raiz_2006.midi]</p>
+                </div>
+
+                <div class="widget">
+                    <h3>:: Contadô de Visitas ::</h3>
+                    <div class="counter" id="contador">004859</div>
+                </div>
+
+                <div class="widget">
+                    <h3>:: Meus Parceiros ::</h3>
+                    <ul>
+                        <li><a href="#" onclick="alert('Link externo simulado!')"># Blog Do Sertão</a></li>
+                        <li><a href="#" onclick="alert('Link externo simulado!')"># Fã Clube MTR</a></li>
+                        <li><a href="#" onclick="alert('Link externo simulado!')"># Baile de Galpão Web</a></li>
+                        <li><a href="#" onclick="alert('Link externo simulado!')"># Portal do Agronegócio</a></li>
+                    </ul>
+                </div>
+
+                <div class="widget">
+                    <h3>:: Horário da Lida ::</h3>
+                    <p id="relogio" style="font-weight: bold; text-align: center; font-size: 14px; color: #8b4513;">00:00:00</p>
+                </div>
+            </aside>
         </div>
+
+        <footer>
+            <p>© 2006 AgroTaigo - Todos os direitos reservados no estilo Cuiúdo.</p>
+            <p>Melhor visualizado em Internet Explorer 6.0 | Resolução 800x600 px 🖥️</p>
+
+            <div class="badge-bar">
+                <span class="badge" style="background:#00f; color:#fff;">HTML 4.01</span>
+                <span class="badge" style="background:#800080; color:#fff;">BLOGSPOT</span>
+                <span class="badge" style="background:#008000; color:#fff;">AGRO_RAIZ</span>
+                <span class="badge" style="background:#ff8c00; color:#fff;">MSN ONLINE</span>
+            </div>
+        </footer>
     </div>
 
     <script>
-        // Função para aumentar o contador de Hype
-        function addHype(button) {
-            const countSpan = button.querySelector('.count');
-            let currentCount = parseInt(countSpan.innerText);
-            countSpan.innerText = currentCount + 1;
-            
-            // Efeito visual rápido
-            button.style.transform = "scale(1.2)";
-            setTimeout(() => {
-                button.style.transform = "scale(1)";
-            }, 150);
+        // Alerta retrô de boas-vindas ao carregar a página
+        window.onload = function() {
+            alert("🤠 BEM-VINDO AO BLOG DO AGROTAIGO! 🌾\n\nPrepare o chimarrão e curta o blog mais cuiúdo da internet!");
+            atualizarRelogio();
+            setInterval(atualizarRelogio, 1000);
+        };
+
+        // Contador de Curtidas
+        let curtidas = 12;
+        function darLike() {
+            curtidas++;
+            document.getElementById("like-count").innerText = curtidas;
+            alert("Valeu pelo apoio e pela curtida, companheiro(a)! 🤠🌾");
         }
 
-        // Função para adicionar mensagens no Mural de Grafite
-        function addGraffiti() {
-            const input = document.getElementById('tagInput');
-            const display = document.getElementById('wallDisplay');
-            
-            if (input.value.trim() !== "") {
-                const newTag = document.createElement('div');
-                // Formatação retrô
-                newTag.innerHTML = `&gt; [ANÔNIMO_${Math.floor(Math.random() * 900 + 100)}]: ${escapeHtml(input.value)}`;
-                display.appendChild(newTag);
-                
-                // Limpa o input e faz rolar para baixo
-                input.value = "";
-                display.scrollTop = display.scrollHeight;
+        // Simulador de Player de Música MIDI
+        let tocando = false;
+        function toggleMusica() {
+            const btn = document.getElementById("music-btn");
+            if (!tocando) {
+                btn.innerHTML = "⏸ Pausar Modão";
+                btn.style.backgroundColor = "#90ee90";
+                alert("🔊 Tocando: Sertanejo_Raiz_2006.midi\n(Aumente o som das caixinhas de som!)");
+                tocando = true;
+            } else {
+                btn.innerHTML = "▶ Tocar Modão MIDI";
+                btn.style.backgroundColor = "#d4d0c8";
+                tocando = false;
             }
         }
 
-        // Prevenção simples contra código malicioso no texto inserido
-        function escapeHtml(text) {
-            return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        // Adicionar Recado no Livro de Visitas dinamicamente
+        function adicionarRecado(event) {
+            event.preventDefault();
+            const autor = document.getElementById("autor").value;
+            const mensagem = document.getElementById("mensagem").value;
+            const lista = document.getElementById("lista-recados");
+
+            const novoRecado = document.createElement("div");
+            novoRecado.className = "guestbook-item";
+            novoRecado.innerHTML = `<b>${autor}:</b> ${mensagem}`;
+
+            lista.insertBefore(novoRecado, lista.firstChild);
+
+            document.getElementById("autor").value = "";
+            document.getElementById("mensagem").value = "";
+            alert("Recado postado com sucesso! Tmj!! 🚜");
         }
 
-        // Efeito sonoro simulado (Web Audio API) ao clicar no áudio
-        function playSwooshSound() {
-            const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-            const osc = audioCtx.createOscillator();
-            const gain = audioCtx.createGain();
-            
-            osc.type = 'sine';
-            osc.frequency.setValueAtTime(800, audioCtx.currentTime);
-            osc.frequency.exponentialRampToValueAtTime(100, audioCtx.currentTime + 0.15);
-            
-            gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
-            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
-            
-            osc.connect(gain);
-            gain.connect(audioCtx.destination);
-            
-            osc.start();
-            osc.stop(audioCtx.currentTime + 0.15);
+        // Relógio digital no widget
+        function atualizarRelogio() {
+            const agora = new Date();
+            const horas = String(agora.getHours()).padStart(2, '0');
+            const minutos = String(agora.getMinutes()).padStart(2, '0');
+            const segundos = String(agora.getSeconds()).padStart(2, '0');
+            const el = document.getElementById("relogio");
+            if (el) {
+                el.innerText = `${horas}:${minutos}:${segundos}`;
+            }
         }
     </script>
 </body>
